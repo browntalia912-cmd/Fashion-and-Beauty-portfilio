@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Most Ahona Anjum - Fashion Trend Analysis Portfolio</title>
+    <style>
+        /* Base Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        :root {
+            --bg-color: #f8f9fa;
+            --text-color: #212529;
+            --accent-color: #4f46e5; 
+            --card-bg: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #111827;
+            color: white;
+            padding: 1.5rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+        nav a {
+            color: #d1d5db;
+            text-decoration: none;
+            margin-left: 2rem;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 6rem 10%;
+            text-align: center;
+            background: linear-gradient(135deg, #1e1b4b 0%, #311042 100%);
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #4338ca;
+        }
+
+        /* Portfolio/Projects Section */
+        .projects-section {
+            padding: 5rem 10%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 3rem;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-img {
+            width: 100%;
+            height: 200px;
+            background-color: #e5e7eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .project-info {
+            padding: 1.5rem;
+        }
+        .project-info h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+        .project-info p {
+            color: #4b5563;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+        .project-link {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: #111827;
+            color: white;
+            padding: 5rem 10%;
+            text-align: center;
+        }
+        .contact-section h2 {
+            margin-bottom: 1rem;
+        }
+        .contact-section p {
+            color: #9ca3af;
+            margin-bottom: 2rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #030712;
+            color: #6b7280;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile View Rules */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            nav a {
+                margin: 0 1rem;
+            }
+            .hero h1 {
+                font-size: 2.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">TrendPortfolio.</a>
+        <nav>
+            <a href="#projects">Research</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Hi, I'm Most Ahona Anjum</h1>
+        <p>Aspiring Fashion Student & Trend Analyst. Investigating the intersection of culture, data, and design to forecast the future of style.</p>
+        <a href="#projects" class="btn">View My Analyses</a>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Fashion Trend Analyses</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="project-img">Trend Report 1</div>
+                <div class="project-info">
+                    <h3>The Rise of Subculture Styles</h3>
+                    <p>A comprehensive trend analysis tracking how underground digital aesthetics moved from TikTok to the runway. Utilized search data and social media sentiment mapping.</p>
+                    <a href="#" class="project-link">Read Full Report &rarr;</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">Trend Report 2</div>
+                <div class="project-info">
+                    <h3>Cyclical Fashion: The Y2K Revival</h3>
+                    <p>A historical comparative analysis examining why 2000s silhouettes returned in the mid-2020s, focusing on consumer psychology, sustainability, and thrift culture.</p>
+                    <a href="#" class="project-link">Read Full Report &rarr;</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">Trend Report 3</div>
+                <div class="project-info">
+                    <h3>Color Forecasting: Post-Minimalism</h3>
+                    <p>A retail data-driven study predicting the shift from neutral tones to hyper-saturated palettes in upcoming seasonal collections based on e-commerce sell-through rates.</p>
+                    <a href="#" class="project-link">Read Full Report &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Academic & Creative Collaboration</h2>
+        <p>I am currently compiling this portfolio for university admissions. I would love to connect or discuss my research methods.</p>
+        <a href="mailto:browntalia912@gmail.com" class="btn">Contact Me</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Trend Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
